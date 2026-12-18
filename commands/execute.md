@@ -1,7 +1,6 @@
 ---
 name: execute
 description: Execute well-specified tasks independently with progress updates and sensible assumptions.
-allowed_tools: read,write,shell
 ---
 
 # Execute Mode

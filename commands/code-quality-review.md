@@ -1,7 +1,6 @@
 ---
 name: code-quality-review
 description: Strict structural maintainability review for abstraction quality, file growth, branching, and simplification.
-allowed_tools: read,shell
 ---
 
 # Code Quality Review

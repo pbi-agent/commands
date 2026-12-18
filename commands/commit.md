@@ -1,7 +1,6 @@
 ---
 name: commit
 description: Commit Mode
-allowed_tools: read,shell
 ---
 
 # Commit Mode
