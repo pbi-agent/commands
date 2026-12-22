@@ -19,3 +19,4 @@ in frontmatter.
 - [`commands/fix-review.md`](commands/fix-review.md): fix review findings from the previous `/review` turn in this session
 - [`commands/commit.md`](commands/commit.md): commit staged changes with validation and focused staging workflow
 - [`commands/code-quality-review.md`](commands/code-quality-review.md): code quality review guidance focused on maintainability and structural improvements
+- [`commands/morning-brief.md`](commands/morning-brief.md): daily read-only brief from signed-in email, calendar and open work, using the `browser-use` skill
